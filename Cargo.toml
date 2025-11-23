@@ -1,0 +1,16 @@
+[package]
+name = "dicom-12bit"
+version = "0.1.0"
+edition = "2021"
+authors = ["Taylor <taylor@hoffmann.io>"]
+description = "CLI tool to convert DICOM files into 12-bit DICOM, using less final space"
+readme = "README.md"
+repository = "https://github.com/TaylorHo/dicom-12bit"
+license = "MIT"
+keywords = ["dicom", "medical-imaging", "compression", "12-bit", "radiology"]
+categories = ["command-line-utilities", "compression", "science"]
+
+[dependencies]
+clap = { version = "4.5.53", features = ["derive"] }
+dicom = "0.9.0"
+twelve_bit = "0.1.1"
